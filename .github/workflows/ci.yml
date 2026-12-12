@@ -33,3 +33,6 @@ jobs:
 
       - name: Build frontend
         run: npm run build
+
+      - name: Test branch protection
+        run: exit 1
